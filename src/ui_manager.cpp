@@ -700,9 +700,9 @@ void handleKeyPress(char key) {
         uint8_t b = M5Cardputer.Display.getBrightness();
         b = (b < 255 - brightnessStep) ? b + brightnessStep : 255;
         M5Cardputer.Display.setBrightness(b);
-    } else if (key == 'c') {
+    } else if (key == '-') {
         changeVolume(-volumeStep);
-    } else if (key == 'v') {
+    } else if (key == '=') {
         changeVolume(volumeStep);
     } else if (key == 't') {
         screenTimeoutEnabled = !screenTimeoutEnabled;
